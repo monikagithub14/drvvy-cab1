@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body {
+  @apply font-outfit;
+}
+
+.sliderimg {
+  background-image: url(/public/images/sliderimg.png);
+}
+.bgguestimage {
+  background-image: url(/public/images/Group.png);
+}
+.mobilebgslider {
+  background-image: url(/public/images/mobileslidebg.png);
+}
+.fullbody {
+  padding-left: 30px;
+  padding-right: 30px;
+}
